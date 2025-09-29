@@ -1,4 +1,7 @@
-streamlit==1.38.0
-pandas
-numpy
-altair
+streamlit>=1.36
+pandas>=2.2
+numpy>=1.26
+altair>=5.2
+plotly>=5.22
+scipy>=1.11      # untuk inverse (multiplier)
+pyarrow>=16      # baca parquet/csv cepat (opsional tapi disarankan)
