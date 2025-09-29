@@ -1,0 +1,781 @@
+﻿metric,year,tanggal,value
+I. Transaksi Berjalan,2010,1/1/2010,5144.29
+I. Transaksi Berjalan,2011,1/1/2011,1685.08
+I. Transaksi Berjalan,2012,1/1/2012,-24418.12
+I. Transaksi Berjalan,2013,1/1/2013,-29109.46
+I. Transaksi Berjalan,2014,1/1/2014,-27509.87
+I. Transaksi Berjalan,2015,1/1/2015,-17518.74
+I. Transaksi Berjalan,2016,1/1/2016,-16952.26
+I. Transaksi Berjalan,2017,1/1/2017,-16195.63
+I. Transaksi Berjalan,2018,1/1/2018,-30633.12
+I. Transaksi Berjalan,2019,1/1/2019,-30278.8
+I. Transaksi Berjalan,2020,1/1/2020,-4433.27
+I. Transaksi Berjalan,2021,1/1/2021,3510.72
+I. Transaksi Berjalan,2022,1/1/2022,13215.13
+I. Transaksi Berjalan,2023,1/1/2023,-2041.66
+I. Transaksi Berjalan,2024,1/1/2024,-8470.13
+A. Barang,2010,1/1/2010,31002.66
+A. Barang,2011,1/1/2011,33825
+A. Barang,2012,1/1/2012,8679.52
+A. Barang,2013,1/1/2013,5833.23
+A. Barang,2014,1/1/2014,6982.57
+A. Barang,2015,1/1/2015,14048.57
+A. Barang,2016,1/1/2016,15317.99
+A. Barang,2017,1/1/2017,18813.93
+A. Barang,2018,1/1/2018,-228.3
+A. Barang,2019,1/1/2019,3507.73
+A. Barang,2020,1/1/2020,28301.28
+A. Barang,2021,1/1/2021,43806.02
+A. Barang,2022,1/1/2022,62672.2
+A. Barang,2023,1/1/2023,46269.36
+A. Barang,2024,1/1/2024,39931.6
+"A. Barang - ekspor, fob",2010,1/1/2010,149965.84
+"A. Barang - ekspor, fob",2011,1/1/2011,191108.71
+"A. Barang - ekspor, fob",2012,1/1/2012,187346.48
+"A. Barang - ekspor, fob",2013,1/1/2013,182089.23
+"A. Barang - ekspor, fob",2014,1/1/2014,175292.79
+"A. Barang - ekspor, fob",2015,1/1/2015,149124.48
+"A. Barang - ekspor, fob",2016,1/1/2016,144469.79
+"A. Barang - ekspor, fob",2017,1/1/2017,168882.51
+"A. Barang - ekspor, fob",2018,1/1/2018,180724.98
+"A. Barang - ekspor, fob",2019,1/1/2019,168455.37
+"A. Barang - ekspor, fob",2020,1/1/2020,163401.81
+"A. Barang - ekspor, fob",2021,1/1/2021,232835.28
+"A. Barang - ekspor, fob",2022,1/1/2022,292538.14
+"A. Barang - ekspor, fob",2023,1/1/2023,257680.63
+"A. Barang - ekspor, fob",2024,1/1/2024,261838.57
+"A. Barang - impor, fob",2010,1/1/2010,-118963.18
+"A. Barang - impor, fob",2011,1/1/2011,-157283.71
+"A. Barang - impor, fob",2012,1/1/2012,-178666.96
+"A. Barang - impor, fob",2013,1/1/2013,-176255.99
+"A. Barang - impor, fob",2014,1/1/2014,-168310.22
+"A. Barang - impor, fob",2015,1/1/2015,-135075.91
+"A. Barang - impor, fob",2016,1/1/2016,-129151.8
+"A. Barang - impor, fob",2017,1/1/2017,-150068.58
+"A. Barang - impor, fob",2018,1/1/2018,-180953.29
+"A. Barang - impor, fob",2019,1/1/2019,-164947.63
+"A. Barang - impor, fob",2020,1/1/2020,-135100.53
+"A. Barang - impor, fob",2021,1/1/2021,-189029.27
+"A. Barang - impor, fob",2022,1/1/2022,-229865.94
+"A. Barang - impor, fob",2023,1/1/2023,-211411.27
+"A. Barang - impor, fob",2024,1/1/2024,-221906.97
+1. Barang Dagangan Umum,2010,1/1/2010,29982.64
+1. Barang Dagangan Umum,2011,1/1/2011,32215.37
+1. Barang Dagangan Umum,2012,1/1/2012,6710.91
+1. Barang Dagangan Umum,2013,1/1/2013,4068.67
+1. Barang Dagangan Umum,2014,1/1/2014,5474.03
+1. Barang Dagangan Umum,2015,1/1/2015,13319.03
+1. Barang Dagangan Umum,2016,1/1/2016,14744.38
+1. Barang Dagangan Umum,2017,1/1/2017,17914.88
+1. Barang Dagangan Umum,2018,1/1/2018,-218.81
+1. Barang Dagangan Umum,2019,1/1/2019,1646.54
+1. Barang Dagangan Umum,2020,1/1/2020,24567.68
+1. Barang Dagangan Umum,2021,1/1/2021,44839.25
+1. Barang Dagangan Umum,2022,1/1/2022,64995.3
+1. Barang Dagangan Umum,2023,1/1/2023,47896.8
+1. Barang Dagangan Umum,2024,1/1/2024,43222.25
+1. Barang Dagangan Umum - Ekspor,2010,1/1/2010,148866.47
+1. Barang Dagangan Umum - Ekspor,2011,1/1/2011,189432.27
+1. Barang Dagangan Umum - Ekspor,2012,1/1/2012,185337.19
+1. Barang Dagangan Umum - Ekspor,2013,1/1/2013,180293.99
+1. Barang Dagangan Umum - Ekspor,2014,1/1/2014,173759.96
+1. Barang Dagangan Umum - Ekspor,2015,1/1/2015,147724.65
+1. Barang Dagangan Umum - Ekspor,2016,1/1/2016,143104.61
+1. Barang Dagangan Umum - Ekspor,2017,1/1/2017,167001.72
+1. Barang Dagangan Umum - Ekspor,2018,1/1/2018,178702.74
+1. Barang Dagangan Umum - Ekspor,2019,1/1/2019,164910.99
+1. Barang Dagangan Umum - Ekspor,2020,1/1/2020,157859.93
+1. Barang Dagangan Umum - Ekspor,2021,1/1/2021,231316.43
+1. Barang Dagangan Umum - Ekspor,2022,1/1/2022,291510.63
+1. Barang Dagangan Umum - Ekspor,2023,1/1/2023,256832.32
+1. Barang Dagangan Umum - Ekspor,2024,1/1/2024,260776.39
+1. Barang Dagangan Umum - Impor,2010,1/1/2010,-118883.83
+1. Barang Dagangan Umum - Impor,2011,1/1/2011,-157216.9
+1. Barang Dagangan Umum - Impor,2012,1/1/2012,-178626.28
+1. Barang Dagangan Umum - Impor,2013,1/1/2013,-176225.32
+1. Barang Dagangan Umum - Impor,2014,1/1/2014,-168285.94
+1. Barang Dagangan Umum - Impor,2015,1/1/2015,-134405.63
+1. Barang Dagangan Umum - Impor,2016,1/1/2016,-128360.23
+1. Barang Dagangan Umum - Impor,2017,1/1/2017,-149086.84
+1. Barang Dagangan Umum - Impor,2018,1/1/2018,-178921.55
+1. Barang Dagangan Umum - Impor,2019,1/1/2019,-163264.45
+1. Barang Dagangan Umum - Impor,2020,1/1/2020,-133292.25
+1. Barang Dagangan Umum - Impor,2021,1/1/2021,-186477.18
+1. Barang Dagangan Umum - Impor,2022,1/1/2022,-226515.33
+1. Barang Dagangan Umum - Impor,2023,1/1/2023,-208935.52
+1. Barang Dagangan Umum - Impor,2024,1/1/2024,-217554.14
+a. Nonmigas,2010,1/1/2010,26750.27
+a. Nonmigas,2011,1/1/2011,32865.5
+a. Nonmigas,2012,1/1/2012,11949.85
+a. Nonmigas,2013,1/1/2013,13777.23
+a. Nonmigas,2014,1/1/2014,17303.64
+a. Nonmigas,2015,1/1/2015,19022.52
+a. Nonmigas,2016,1/1/2016,19516.02
+a. Nonmigas,2017,1/1/2017,25264.32
+a. Nonmigas,2018,1/1/2018,11185.75
+a. Nonmigas,2019,1/1/2019,11965.49
+a. Nonmigas,2020,1/1/2020,29953.81
+a. Nonmigas,2021,1/1/2021,57804.43
+a. Nonmigas,2022,1/1/2022,89772.51
+a. Nonmigas,2023,1/1/2023,67813.62
+a. Nonmigas,2024,1/1/2024,62868.03
+a. Nonmigas - Ekspor,2010,1/1/2010,120208.01
+a. Nonmigas - Ekspor,2011,1/1/2011,151365.6
+a. Nonmigas - Ekspor,2012,1/1/2012,149765.76
+a. Nonmigas - Ekspor,2013,1/1/2013,146705.57
+a. Nonmigas - Ekspor,2014,1/1/2014,145007.89
+a. Nonmigas - Ekspor,2015,1/1/2015,130541.01
+a. Nonmigas - Ekspor,2016,1/1/2016,130188.47
+a. Nonmigas - Ekspor,2017,1/1/2017,151428.76
+a. Nonmigas - Ekspor,2018,1/1/2018,161088.55
+a. Nonmigas - Ekspor,2019,1/1/2019,152929.73
+a. Nonmigas - Ekspor,2020,1/1/2020,149379.55
+a. Nonmigas - Ekspor,2021,1/1/2021,218115.85
+a. Nonmigas - Ekspor,2022,1/1/2022,274471.18
+a. Nonmigas - Ekspor,2023,1/1/2023,241992.29
+a. Nonmigas - Ekspor,2024,1/1/2024,245747.41
+a. Nonmigas - Impor,2010,1/1/2010,-93457.74
+a. Nonmigas - Impor,2011,1/1/2011,-118500.1
+a. Nonmigas - Impor,2012,1/1/2012,-137815.9
+a. Nonmigas - Impor,2013,1/1/2013,-132928.34
+a. Nonmigas - Impor,2014,1/1/2014,-127704.25
+a. Nonmigas - Impor,2015,1/1/2015,-111518.49
+a. Nonmigas - Impor,2016,1/1/2016,-110672.45
+a. Nonmigas - Impor,2017,1/1/2017,-126164.43
+a. Nonmigas - Impor,2018,1/1/2018,-149902.8
+a. Nonmigas - Impor,2019,1/1/2019,-140964.24
+a. Nonmigas - Impor,2020,1/1/2020,-119425.74
+a. Nonmigas - Impor,2021,1/1/2021,-160311.42
+a. Nonmigas - Impor,2022,1/1/2022,-184698.67
+a. Nonmigas - Impor,2023,1/1/2023,-174178.67
+a. Nonmigas - Impor,2024,1/1/2024,-182879.39
+b. Migas,2010,1/1/2010,3232.37
+b. Migas,2011,1/1/2011,-650.13
+b. Migas,2012,1/1/2012,-5238.94
+b. Migas,2013,1/1/2013,-9708.56
+b. Migas,2014,1/1/2014,-11829.61
+b. Migas,2015,1/1/2015,-5703.49
+b. Migas,2016,1/1/2016,-4771.63
+b. Migas,2017,1/1/2017,-7349.45
+b. Migas,2018,1/1/2018,-11404.56
+b. Migas,2019,1/1/2019,-10318.96
+b. Migas,2020,1/1/2020,-5386.13
+b. Migas,2021,1/1/2021,-12965.18
+b. Migas,2022,1/1/2022,-24777.21
+b. Migas,2023,1/1/2023,-19916.82
+b. Migas,2024,1/1/2024,-19645.77
+b. Migas - Ekspor,2010,1/1/2010,28658.46
+b. Migas - Ekspor,2011,1/1/2011,38066.67
+b. Migas - Ekspor,2012,1/1/2012,35571.43
+b. Migas - Ekspor,2013,1/1/2013,33588.42
+b. Migas - Ekspor,2014,1/1/2014,28752.07
+b. Migas - Ekspor,2015,1/1/2015,17183.65
+b. Migas - Ekspor,2016,1/1/2016,12916.14
+b. Migas - Ekspor,2017,1/1/2017,15572.96
+b. Migas - Ekspor,2018,1/1/2018,17614.18
+b. Migas - Ekspor,2019,1/1/2019,11981.26
+b. Migas - Ekspor,2020,1/1/2020,8480.38
+b. Migas - Ekspor,2021,1/1/2021,13200.58
+b. Migas - Ekspor,2022,1/1/2022,17039.45
+b. Migas - Ekspor,2023,1/1/2023,14840.03
+b. Migas - Ekspor,2024,1/1/2024,15028.98
+b. Migas - Impor,2010,1/1/2010,-25426.09
+b. Migas - Impor,2011,1/1/2011,-38716.8
+b. Migas - Impor,2012,1/1/2012,-40810.38
+b. Migas - Impor,2013,1/1/2013,-43296.98
+b. Migas - Impor,2014,1/1/2014,-40581.68
+b. Migas - Impor,2015,1/1/2015,-22887.14
+b. Migas - Impor,2016,1/1/2016,-17687.78
+b. Migas - Impor,2017,1/1/2017,-22922.41
+b. Migas - Impor,2018,1/1/2018,-29018.75
+b. Migas - Impor,2019,1/1/2019,-22300.22
+b. Migas - Impor,2020,1/1/2020,-13866.51
+b. Migas - Impor,2021,1/1/2021,-26165.76
+b. Migas - Impor,2022,1/1/2022,-41816.66
+b. Migas - Impor,2023,1/1/2023,-34756.85
+b. Migas - Impor,2024,1/1/2024,-34674.75
+2. Barang Lainnya,2010,1/1/2010,1020.02
+2. Barang Lainnya,2011,1/1/2011,1609.64
+2. Barang Lainnya,2012,1/1/2012,1968.61
+2. Barang Lainnya,2013,1/1/2013,1764.56
+2. Barang Lainnya,2014,1/1/2014,1508.54
+2. Barang Lainnya,2015,1/1/2015,729.54
+2. Barang Lainnya,2016,1/1/2016,573.61
+2. Barang Lainnya,2017,1/1/2017,899.05
+2. Barang Lainnya,2018,1/1/2018,-9.49
+2. Barang Lainnya,2019,1/1/2019,1861.19
+2. Barang Lainnya,2020,1/1/2020,3733.6
+2. Barang Lainnya,2021,1/1/2021,-1033.23
+2. Barang Lainnya,2022,1/1/2022,-2323.1
+2. Barang Lainnya,2023,1/1/2023,-1627.43
+2. Barang Lainnya,2024,1/1/2024,-3290.65
+2. Barang Lainnya - Ekspor,2010,1/1/2010,1099.37
+2. Barang Lainnya - Ekspor,2011,1/1/2011,1676.44
+2. Barang Lainnya - Ekspor,2012,1/1/2012,2009.29
+2. Barang Lainnya - Ekspor,2013,1/1/2013,1795.23
+2. Barang Lainnya - Ekspor,2014,1/1/2014,1532.83
+2. Barang Lainnya - Ekspor,2015,1/1/2015,1399.83
+2. Barang Lainnya - Ekspor,2016,1/1/2016,1365.18
+2. Barang Lainnya - Ekspor,2017,1/1/2017,1880.79
+2. Barang Lainnya - Ekspor,2018,1/1/2018,2022.25
+2. Barang Lainnya - Ekspor,2019,1/1/2019,3544.38
+2. Barang Lainnya - Ekspor,2020,1/1/2020,5541.88
+2. Barang Lainnya - Ekspor,2021,1/1/2021,1518.85
+2. Barang Lainnya - Ekspor,2022,1/1/2022,1027.51
+2. Barang Lainnya - Ekspor,2023,1/1/2023,848.32
+2. Barang Lainnya - Ekspor,2024,1/1/2024,1062.18
+2. Barang Lainnya - Impor,2010,1/1/2010,-79.35
+2. Barang Lainnya - Impor,2011,1/1/2011,-66.8
+2. Barang Lainnya - Impor,2012,1/1/2012,-40.67
+2. Barang Lainnya - Impor,2013,1/1/2013,-30.67
+2. Barang Lainnya - Impor,2014,1/1/2014,-24.29
+2. Barang Lainnya - Impor,2015,1/1/2015,-670.29
+2. Barang Lainnya - Impor,2016,1/1/2016,-791.57
+2. Barang Lainnya - Impor,2017,1/1/2017,-981.74
+2. Barang Lainnya - Impor,2018,1/1/2018,-2031.73
+2. Barang Lainnya - Impor,2019,1/1/2019,-1683.18
+2. Barang Lainnya - Impor,2020,1/1/2020,-1808.28
+2. Barang Lainnya - Impor,2021,1/1/2021,-2552.08
+2. Barang Lainnya - Impor,2022,1/1/2022,-3350.61
+2. Barang Lainnya - Impor,2023,1/1/2023,-2475.75
+2. Barang Lainnya - Impor,2024,1/1/2024,-4352.83
+B. Jasa,2010,1/1/2010,-9790.51
+B. Jasa,2011,1/1/2011,-9803.27
+B. Jasa,2012,1/1/2012,-10564.2
+B. Jasa,2013,1/1/2013,-12070.48
+B. Jasa,2014,1/1/2014,-10009.69
+B. Jasa,2015,1/1/2015,-8696.67
+B. Jasa,2016,1/1/2016,-7083.66
+B. Jasa,2017,1/1/2017,-7379.16
+B. Jasa,2018,1/1/2018,-6485.07
+B. Jasa,2019,1/1/2019,-7640.8
+B. Jasa,2020,1/1/2020,-9755.48
+B. Jasa,2021,1/1/2021,-14598.51
+B. Jasa,2022,1/1/2022,-19957.12
+B. Jasa,2023,1/1/2023,-17676.1
+B. Jasa,2024,1/1/2024,-18482.11
+B. Jasa - Ekspor,2010,1/1/2010,16670.49
+B. Jasa - Ekspor,2011,1/1/2011,21888.15
+B. Jasa - Ekspor,2012,1/1/2012,23660.23
+B. Jasa - Ekspor,2013,1/1/2013,22944.08
+B. Jasa - Ekspor,2014,1/1/2014,23530.93
+B. Jasa - Ekspor,2015,1/1/2015,22220.88
+B. Jasa - Ekspor,2016,1/1/2016,23323.54
+B. Jasa - Ekspor,2017,1/1/2017,25327.66
+B. Jasa - Ekspor,2018,1/1/2018,31206.85
+B. Jasa - Ekspor,2019,1/1/2019,31641.58
+B. Jasa - Ekspor,2020,1/1/2020,15015.99
+B. Jasa - Ekspor,2021,1/1/2021,13951.27
+B. Jasa - Ekspor,2022,1/1/2022,23207.56
+B. Jasa - Ekspor,2023,1/1/2023,33606.82
+B. Jasa - Ekspor,2024,1/1/2024,39029.76
+B. Jasa - Impor,2010,1/1/2010,-26460.99
+B. Jasa - Impor,2011,1/1/2011,-31691.42
+B. Jasa - Impor,2012,1/1/2012,-34224.43
+B. Jasa - Impor,2013,1/1/2013,-35014.56
+B. Jasa - Impor,2014,1/1/2014,-33540.62
+B. Jasa - Impor,2015,1/1/2015,-30917.55
+B. Jasa - Impor,2016,1/1/2016,-30407.21
+B. Jasa - Impor,2017,1/1/2017,-32706.82
+B. Jasa - Impor,2018,1/1/2018,-37691.92
+B. Jasa - Impor,2019,1/1/2019,-39282.38
+B. Jasa - Impor,2020,1/1/2020,-24771.47
+B. Jasa - Impor,2021,1/1/2021,-28549.79
+B. Jasa - Impor,2022,1/1/2022,-43164.68
+B. Jasa - Impor,2023,1/1/2023,-51282.91
+B. Jasa - Impor,2024,1/1/2024,-57511.88
+C. Pendapatan Primer,2010,1/1/2010,-20698.16
+C. Pendapatan Primer,2011,1/1/2011,-26547.17
+C. Pendapatan Primer,2012,1/1/2012,-26627.83
+C. Pendapatan Primer,2013,1/1/2013,-27050.35
+C. Pendapatan Primer,2014,1/1/2014,-29702.61
+C. Pendapatan Primer,2015,1/1/2015,-28379.13
+C. Pendapatan Primer,2016,1/1/2016,-29647.02
+C. Pendapatan Primer,2017,1/1/2017,-32130.58
+C. Pendapatan Primer,2018,1/1/2018,-30815.15
+C. Pendapatan Primer,2019,1/1/2019,-33774.66
+C. Pendapatan Primer,2020,1/1/2020,-28910.57
+C. Pendapatan Primer,2021,1/1/2021,-31960.62
+C. Pendapatan Primer,2022,1/1/2022,-35302.89
+C. Pendapatan Primer,2023,1/1/2023,-36014.7
+C. Pendapatan Primer,2024,1/1/2024,-35896.81
+C. Pendapatan Primer - Penerimaan,2010,1/1/2010,1933.88
+C. Pendapatan Primer - Penerimaan,2011,1/1/2011,2581.12
+C. Pendapatan Primer - Penerimaan,2012,1/1/2012,2649.63
+C. Pendapatan Primer - Penerimaan,2013,1/1/2013,2601.77
+C. Pendapatan Primer - Penerimaan,2014,1/1/2014,2129.61
+C. Pendapatan Primer - Penerimaan,2015,1/1/2015,2821.7
+C. Pendapatan Primer - Penerimaan,2016,1/1/2016,4048.45
+C. Pendapatan Primer - Penerimaan,2017,1/1/2017,5574.92
+C. Pendapatan Primer - Penerimaan,2018,1/1/2018,9301.83
+C. Pendapatan Primer - Penerimaan,2019,1/1/2019,7372.5
+C. Pendapatan Primer - Penerimaan,2020,1/1/2020,5221.94
+C. Pendapatan Primer - Penerimaan,2021,1/1/2021,6738.68
+C. Pendapatan Primer - Penerimaan,2022,1/1/2022,7530.39
+C. Pendapatan Primer - Penerimaan,2023,1/1/2023,7905.61
+C. Pendapatan Primer - Penerimaan,2024,1/1/2024,10011.65
+C. Pendapatan Primer - Pembayaran,2010,1/1/2010,-22632.04
+C. Pendapatan Primer - Pembayaran,2011,1/1/2011,-29128.28
+C. Pendapatan Primer - Pembayaran,2012,1/1/2012,-29277.45
+C. Pendapatan Primer - Pembayaran,2013,1/1/2013,-29652.13
+C. Pendapatan Primer - Pembayaran,2014,1/1/2014,-31832.22
+C. Pendapatan Primer - Pembayaran,2015,1/1/2015,-31200.83
+C. Pendapatan Primer - Pembayaran,2016,1/1/2016,-33695.48
+C. Pendapatan Primer - Pembayaran,2017,1/1/2017,-37705.5
+C. Pendapatan Primer - Pembayaran,2018,1/1/2018,-40116.99
+C. Pendapatan Primer - Pembayaran,2019,1/1/2019,-41147.16
+C. Pendapatan Primer - Pembayaran,2020,1/1/2020,-34132.51
+C. Pendapatan Primer - Pembayaran,2021,1/1/2021,-38699.31
+C. Pendapatan Primer - Pembayaran,2022,1/1/2022,-42833.28
+C. Pendapatan Primer - Pembayaran,2023,1/1/2023,-43920.31
+C. Pendapatan Primer - Pembayaran,2024,1/1/2024,-45908.46
+D. Pendapatan Sekunder,2010,1/1/2010,4630.3
+D. Pendapatan Sekunder,2011,1/1/2011,4210.51
+D. Pendapatan Sekunder,2012,1/1/2012,4094.38
+D. Pendapatan Sekunder,2013,1/1/2013,4178.15
+D. Pendapatan Sekunder,2014,1/1/2014,5219.87
+D. Pendapatan Sekunder,2015,1/1/2015,5508.49
+D. Pendapatan Sekunder,2016,1/1/2016,4460.44
+D. Pendapatan Sekunder,2017,1/1/2017,4500.18
+D. Pendapatan Sekunder,2018,1/1/2018,6895.41
+D. Pendapatan Sekunder,2019,1/1/2019,7628.92
+D. Pendapatan Sekunder,2020,1/1/2020,5931.51
+D. Pendapatan Sekunder,2021,1/1/2021,6263.84
+D. Pendapatan Sekunder,2022,1/1/2022,5802.94
+D. Pendapatan Sekunder,2023,1/1/2023,5379.77
+D. Pendapatan Sekunder,2024,1/1/2024,5977.19
+D. Pendapatan Sekunder - Penerimaan,2010,1/1/2010,7571.25
+D. Pendapatan Sekunder - Penerimaan,2011,1/1/2011,7635.63
+D. Pendapatan Sekunder - Penerimaan,2012,1/1/2012,8066.75
+D. Pendapatan Sekunder - Penerimaan,2013,1/1/2013,8508.3
+D. Pendapatan Sekunder - Penerimaan,2014,1/1/2014,9373.54
+D. Pendapatan Sekunder - Penerimaan,2015,1/1/2015,10361.58
+D. Pendapatan Sekunder - Penerimaan,2016,1/1/2016,9831.66
+D. Pendapatan Sekunder - Penerimaan,2017,1/1/2017,9966.7
+D. Pendapatan Sekunder - Penerimaan,2018,1/1/2018,12220.3
+D. Pendapatan Sekunder - Penerimaan,2019,1/1/2019,12676.53
+D. Pendapatan Sekunder - Penerimaan,2020,1/1/2020,10623.74
+D. Pendapatan Sekunder - Penerimaan,2021,1/1/2021,10803.53
+D. Pendapatan Sekunder - Penerimaan,2022,1/1/2022,13937.85
+D. Pendapatan Sekunder - Penerimaan,2023,1/1/2023,15264.08
+D. Pendapatan Sekunder - Penerimaan,2024,1/1/2024,16847.64
+D. Pendapatan Sekunder - Pembayaran,2010,1/1/2010,-2940.95
+D. Pendapatan Sekunder - Pembayaran,2011,1/1/2011,-3425.12
+D. Pendapatan Sekunder - Pembayaran,2012,1/1/2012,-3972.37
+D. Pendapatan Sekunder - Pembayaran,2013,1/1/2013,-4330.15
+D. Pendapatan Sekunder - Pembayaran,2014,1/1/2014,-4153.67
+D. Pendapatan Sekunder - Pembayaran,2015,1/1/2015,-4853.09
+D. Pendapatan Sekunder - Pembayaran,2016,1/1/2016,-5371.22
+D. Pendapatan Sekunder - Pembayaran,2017,1/1/2017,-5466.52
+D. Pendapatan Sekunder - Pembayaran,2018,1/1/2018,-5324.89
+D. Pendapatan Sekunder - Pembayaran,2019,1/1/2019,-5047.61
+D. Pendapatan Sekunder - Pembayaran,2020,1/1/2020,-4692.23
+D. Pendapatan Sekunder - Pembayaran,2021,1/1/2021,-4539.69
+D. Pendapatan Sekunder - Pembayaran,2022,1/1/2022,-8134.9
+D. Pendapatan Sekunder - Pembayaran,2023,1/1/2023,-9884.31
+D. Pendapatan Sekunder - Pembayaran,2024,1/1/2024,-10870.44
+II. Transaksi Modal,2010,1/1/2010,49.85
+II. Transaksi Modal,2011,1/1/2011,32.89
+II. Transaksi Modal,2012,1/1/2012,50.57
+II. Transaksi Modal,2013,1/1/2013,45.29
+II. Transaksi Modal,2014,1/1/2014,26.57
+II. Transaksi Modal,2015,1/1/2015,16.63
+II. Transaksi Modal,2016,1/1/2016,40.71
+II. Transaksi Modal,2017,1/1/2017,46.2
+II. Transaksi Modal,2018,1/1/2018,97.16
+II. Transaksi Modal,2019,1/1/2019,39.06
+II. Transaksi Modal,2020,1/1/2020,36.91
+II. Transaksi Modal,2021,1/1/2021,80.15
+II. Transaksi Modal,2022,1/1/2022,476.19
+II. Transaksi Modal,2023,1/1/2023,27.75
+II. Transaksi Modal,2024,1/1/2024,40.01
+II. Transaksi Modal - Penerimaan,2010,1/1/2010,49.85
+II. Transaksi Modal - Penerimaan,2011,1/1/2011,32.89
+II. Transaksi Modal - Penerimaan,2012,1/1/2012,50.57
+II. Transaksi Modal - Penerimaan,2013,1/1/2013,45.29
+II. Transaksi Modal - Penerimaan,2014,1/1/2014,26.57
+II. Transaksi Modal - Penerimaan,2015,1/1/2015,16.63
+II. Transaksi Modal - Penerimaan,2016,1/1/2016,40.71
+II. Transaksi Modal - Penerimaan,2017,1/1/2017,46.2
+II. Transaksi Modal - Penerimaan,2018,1/1/2018,97.16
+II. Transaksi Modal - Penerimaan,2019,1/1/2019,39.06
+II. Transaksi Modal - Penerimaan,2020,1/1/2020,36.91
+II. Transaksi Modal - Penerimaan,2021,1/1/2021,80.15
+II. Transaksi Modal - Penerimaan,2022,1/1/2022,476.19
+II. Transaksi Modal - Penerimaan,2023,1/1/2023,27.75
+II. Transaksi Modal - Penerimaan,2024,1/1/2024,40.01
+II. Transaksi Modal - Pembayaran,2010,1/1/2010,
+II. Transaksi Modal - Pembayaran,2011,1/1/2011,
+II. Transaksi Modal - Pembayaran,2012,1/1/2012,
+II. Transaksi Modal - Pembayaran,2013,1/1/2013,
+II. Transaksi Modal - Pembayaran,2014,1/1/2014,
+II. Transaksi Modal - Pembayaran,2015,1/1/2015,
+II. Transaksi Modal - Pembayaran,2016,1/1/2016,
+II. Transaksi Modal - Pembayaran,2017,1/1/2017,
+II. Transaksi Modal - Pembayaran,2018,1/1/2018,
+II. Transaksi Modal - Pembayaran,2019,1/1/2019,
+II. Transaksi Modal - Pembayaran,2020,1/1/2020,
+II. Transaksi Modal - Pembayaran,2021,1/1/2021,
+II. Transaksi Modal - Pembayaran,2022,1/1/2022,
+II. Transaksi Modal - Pembayaran,2023,1/1/2023,
+II. Transaksi Modal - Pembayaran,2024,1/1/2024,
+III. Transaksi Finansial,2010,1/1/2010,26476.13
+III. Transaksi Finansial,2011,1/1/2011,13603.33
+III. Transaksi Finansial,2012,1/1/2012,24858.06
+III. Transaksi Finansial,2013,1/1/2013,21925.58
+III. Transaksi Finansial,2014,1/1/2014,44916.08
+III. Transaksi Finansial,2015,1/1/2015,16843.1
+III. Transaksi Finansial,2016,1/1/2016,29305.64
+III. Transaksi Finansial,2017,1/1/2017,28685.84
+III. Transaksi Finansial,2018,1/1/2018,25122.03
+III. Transaksi Finansial,2019,1/1/2019,36563.59
+III. Transaksi Finansial,2020,1/1/2020,7884.35
+III. Transaksi Finansial,2021,1/1/2021,12492.25
+III. Transaksi Finansial,2022,1/1/2022,-9156.74
+III. Transaksi Finansial,2023,1/1/2023,9846.21
+III. Transaksi Finansial,2024,1/1/2024,17476.06
+III. Transaksi Finansial - Aset,2010,1/1/2010,-7294.22
+III. Transaksi Finansial - Aset,2011,1/1/2011,-16453.46
+III. Transaksi Finansial - Aset,2012,1/1/2012,-17971.27
+III. Transaksi Finansial - Aset,2013,1/1/2013,-15467.05
+III. Transaksi Finansial - Aset,2014,1/1/2014,-10786.21
+III. Transaksi Finansial - Aset,2015,1/1/2015,-21488.65
+III. Transaksi Finansial - Aset,2016,1/1/2016,15919.91
+III. Transaksi Finansial - Aset,2017,1/1/2017,-18409.7
+III. Transaksi Finansial - Aset,2018,1/1/2018,-19185.84
+III. Transaksi Finansial - Aset,2019,1/1/2019,-15339.5
+III. Transaksi Finansial - Aset,2020,1/1/2020,-16830.79
+III. Transaksi Finansial - Aset,2021,1/1/2021,-13714.77
+III. Transaksi Finansial - Aset,2022,1/1/2022,-26229.3
+III. Transaksi Finansial - Aset,2023,1/1/2023,-20314.67
+III. Transaksi Finansial - Aset,2024,1/1/2024,-28035.45
+III. Transaksi Finansial - Kewajiban,2010,1/1/2010,33770.35
+III. Transaksi Finansial - Kewajiban,2011,1/1/2011,30056.8
+III. Transaksi Finansial - Kewajiban,2012,1/1/2012,42829.33
+III. Transaksi Finansial - Kewajiban,2013,1/1/2013,37392.63
+III. Transaksi Finansial - Kewajiban,2014,1/1/2014,55702.29
+III. Transaksi Finansial - Kewajiban,2015,1/1/2015,38331.75
+III. Transaksi Finansial - Kewajiban,2016,1/1/2016,13385.73
+III. Transaksi Finansial - Kewajiban,2017,1/1/2017,47095.55
+III. Transaksi Finansial - Kewajiban,2018,1/1/2018,44307.87
+III. Transaksi Finansial - Kewajiban,2019,1/1/2019,51903.08
+III. Transaksi Finansial - Kewajiban,2020,1/1/2020,24715.14
+III. Transaksi Finansial - Kewajiban,2021,1/1/2021,26207.01
+III. Transaksi Finansial - Kewajiban,2022,1/1/2022,17072.56
+III. Transaksi Finansial - Kewajiban,2023,1/1/2023,30160.88
+III. Transaksi Finansial - Kewajiban,2024,1/1/2024,45511.52
+1. Investasi Langsung,2010,1/1/2010,11106.33
+1. Investasi Langsung,2011,1/1/2011,11528.39
+1. Investasi Langsung,2012,1/1/2012,13716.23
+1. Investasi Langsung,2013,1/1/2013,12170.06
+1. Investasi Langsung,2014,1/1/2014,14733.2
+1. Investasi Langsung,2015,1/1/2015,10704.48
+1. Investasi Langsung,2016,1/1/2016,16135.92
+1. Investasi Langsung,2017,1/1/2017,18502.04
+1. Investasi Langsung,2018,1/1/2018,12510.61
+1. Investasi Langsung,2019,1/1/2019,20531.07
+1. Investasi Langsung,2020,1/1/2020,14142.47
+1. Investasi Langsung,2021,1/1/2021,17286.35
+1. Investasi Langsung,2022,1/1/2022,18067.21
+1. Investasi Langsung,2023,1/1/2023,14417.41
+1. Investasi Langsung,2024,1/1/2024,14851.82
+a. Aset,2010,1/1/2010,-4185.68
+a. Aset,2011,1/1/2011,-9036.54
+a. Aset,2012,1/1/2012,-7484.55
+a. Aset,2013,1/1/2013,-11111.69
+a. Aset,2014,1/1/2014,-10387.53
+a. Aset,2015,1/1/2015,-9074.65
+a. Aset,2016,1/1/2016,11594.2
+a. Aset,2017,1/1/2017,-2008.27
+a. Aset,2018,1/1/2018,-6399.22
+a. Aset,2019,1/1/2019,-4462.48
+a. Aset,2020,1/1/2020,-5032.6
+a. Aset,2021,1/1/2021,-3926.73
+a. Aset,2022,1/1/2022,-6634.82
+a. Aset,2023,1/1/2023,-7125.95
+a. Aset,2024,1/1/2024,-9278.21
+b. Kewajiban,2010,1/1/2010,15292.01
+b. Kewajiban,2011,1/1/2011,20564.94
+b. Kewajiban,2012,1/1/2012,21200.78
+b. Kewajiban,2013,1/1/2013,23281.74
+b. Kewajiban,2014,1/1/2014,25120.73
+b. Kewajiban,2015,1/1/2015,19779.13
+b. Kewajiban,2016,1/1/2016,4541.71
+b. Kewajiban,2017,1/1/2017,20510.31
+b. Kewajiban,2018,1/1/2018,18909.83
+b. Kewajiban,2019,1/1/2019,24993.55
+b. Kewajiban,2020,1/1/2020,19175.08
+b. Kewajiban,2021,1/1/2021,21213.08
+b. Kewajiban,2022,1/1/2022,24702.03
+b. Kewajiban,2023,1/1/2023,21543.36
+b. Kewajiban,2024,1/1/2024,24130.03
+2. Investasi Portofolio,2010,1/1/2010,13201.98
+2. Investasi Portofolio,2011,1/1/2011,3806.37
+2. Investasi Portofolio,2012,1/1/2012,9206.43
+2. Investasi Portofolio,2013,1/1/2013,10872.61
+2. Investasi Portofolio,2014,1/1/2014,26066.63
+2. Investasi Portofolio,2015,1/1/2015,16182.68
+2. Investasi Portofolio,2016,1/1/2016,18995.58
+2. Investasi Portofolio,2017,1/1/2017,21059.01
+2. Investasi Portofolio,2018,1/1/2018,9311.91
+2. Investasi Portofolio,2019,1/1/2019,21990.29
+2. Investasi Portofolio,2020,1/1/2020,3368.89
+2. Investasi Portofolio,2021,1/1/2021,5085.57
+2. Investasi Portofolio,2022,1/1/2022,-11630.58
+2. Investasi Portofolio,2023,1/1/2023,2207.51
+2. Investasi Portofolio,2024,1/1/2024,8245.18
+a. Aset,2010,1/1/2010,-2511.3
+a. Aset,2011,1/1/2011,-1189.45
+a. Aset,2012,1/1/2012,-5467.02
+a. Aset,2013,1/1/2013,-1272.76
+a. Aset,2014,1/1/2014,2586.74
+a. Aset,2015,1/1/2015,-1268.43
+a. Aset,2016,1/1/2016,2218.06
+a. Aset,2017,1/1/2017,-3355.78
+a. Aset,2018,1/1/2018,-5171.3
+a. Aset,2019,1/1/2019,409.61
+a. Aset,2020,1/1/2020,-1198.56
+a. Aset,2021,1/1/2021,-1777.55
+a. Aset,2022,1/1/2022,-5045.21
+a. Aset,2023,1/1/2023,-2896.96
+a. Aset,2024,1/1/2024,-3990.02
+b. Kewajiban,2010,1/1/2010,15713.28
+b. Kewajiban,2011,1/1/2011,4995.82
+b. Kewajiban,2012,1/1/2012,14673.45
+b. Kewajiban,2013,1/1/2013,12145.37
+b. Kewajiban,2014,1/1/2014,23479.89
+b. Kewajiban,2015,1/1/2015,17451.11
+b. Kewajiban,2016,1/1/2016,16777.53
+b. Kewajiban,2017,1/1/2017,24414.79
+b. Kewajiban,2018,1/1/2018,14483.2
+b. Kewajiban,2019,1/1/2019,21580.67
+b. Kewajiban,2020,1/1/2020,4567.45
+b. Kewajiban,2021,1/1/2021,6863.12
+b. Kewajiban,2022,1/1/2022,-6585.37
+b. Kewajiban,2023,1/1/2023,5104.47
+b. Kewajiban,2024,1/1/2024,12235.2
+b. Investasi Portofolio - Kewajiban - Sektor publik,2010,1/1/2010,13526.06
+b. Investasi Portofolio - Kewajiban - Sektor publik,2011,1/1/2011,826.5
+b. Investasi Portofolio - Kewajiban - Sektor publik,2012,1/1/2012,9251.2
+b. Investasi Portofolio - Kewajiban - Sektor publik,2013,1/1/2013,10257.27
+b. Investasi Portofolio - Kewajiban - Sektor publik,2014,1/1/2014,15379.83
+b. Investasi Portofolio - Kewajiban - Sektor publik,2015,1/1/2015,17386.1
+b. Investasi Portofolio - Kewajiban - Sektor publik,2016,1/1/2016,16834.66
+b. Investasi Portofolio - Kewajiban - Sektor publik,2017,1/1/2017,21877.43
+b. Investasi Portofolio - Kewajiban - Sektor publik,2018,1/1/2018,9503.59
+b. Investasi Portofolio - Kewajiban - Sektor publik,2019,1/1/2019,14972.73
+b. Investasi Portofolio - Kewajiban - Sektor publik,2020,1/1/2020,1423.71
+b. Investasi Portofolio - Kewajiban - Sektor publik,2021,1/1/2021,-615.82
+b. Investasi Portofolio - Kewajiban - Sektor publik,2022,1/1/2022,-6889.48
+b. Investasi Portofolio - Kewajiban - Sektor publik,2023,1/1/2023,8916.1
+b. Investasi Portofolio - Kewajiban - Sektor publik,2024,1/1/2024,16638.64
+b. Investasi Portofolio - Kewajiban - Sektor swasta,2010,1/1/2010,2187.22
+b. Investasi Portofolio - Kewajiban - Sektor swasta,2011,1/1/2011,4169.31
+b. Investasi Portofolio - Kewajiban - Sektor swasta,2012,1/1/2012,5422.25
+b. Investasi Portofolio - Kewajiban - Sektor swasta,2013,1/1/2013,1888.1
+b. Investasi Portofolio - Kewajiban - Sektor swasta,2014,1/1/2014,8100.06
+b. Investasi Portofolio - Kewajiban - Sektor swasta,2015,1/1/2015,65.02
+b. Investasi Portofolio - Kewajiban - Sektor swasta,2016,1/1/2016,-57.13
+b. Investasi Portofolio - Kewajiban - Sektor swasta,2017,1/1/2017,2537.37
+b. Investasi Portofolio - Kewajiban - Sektor swasta,2018,1/1/2018,4979.62
+b. Investasi Portofolio - Kewajiban - Sektor swasta,2019,1/1/2019,6607.94
+b. Investasi Portofolio - Kewajiban - Sektor swasta,2020,1/1/2020,3143.74
+b. Investasi Portofolio - Kewajiban - Sektor swasta,2021,1/1/2021,7478.94
+b. Investasi Portofolio - Kewajiban - Sektor swasta,2022,1/1/2022,304.11
+b. Investasi Portofolio - Kewajiban - Sektor swasta,2023,1/1/2023,-3811.63
+b. Investasi Portofolio - Kewajiban - Sektor swasta,2024,1/1/2024,-4403.44
+3. Derivatif Finansial,2010,1/1/2010,-94.39
+3. Derivatif Finansial,2011,1/1/2011,69.35
+3. Derivatif Finansial,2012,1/1/2012,12.99
+3. Derivatif Finansial,2013,1/1/2013,-334.36
+3. Derivatif Finansial,2014,1/1/2014,-155.55
+3. Derivatif Finansial,2015,1/1/2015,19.96
+3. Derivatif Finansial,2016,1/1/2016,-9.05
+3. Derivatif Finansial,2017,1/1/2017,-127.77
+3. Derivatif Finansial,2018,1/1/2018,33.61
+3. Derivatif Finansial,2019,1/1/2019,186.4
+3. Derivatif Finansial,2020,1/1/2020,17.73
+3. Derivatif Finansial,2021,1/1/2021,332.71
+3. Derivatif Finansial,2022,1/1/2022,48.36
+3. Derivatif Finansial,2023,1/1/2023,167.29
+3. Derivatif Finansial,2024,1/1/2024,291.42
+4. Investasi Lainnya,2010,1/1/2010,2262.2
+4. Investasi Lainnya,2011,1/1/2011,-1800.78
+4. Investasi Lainnya,2012,1/1/2012,1922.42
+4. Investasi Lainnya,2013,1/1/2013,-782.72
+4. Investasi Lainnya,2014,1/1/2014,4271.8
+4. Investasi Lainnya,2015,1/1/2015,-10064.02
+4. Investasi Lainnya,2016,1/1/2016,-5816.82
+4. Investasi Lainnya,2017,1/1/2017,-10747.44
+4. Investasi Lainnya,2018,1/1/2018,3265.9
+4. Investasi Lainnya,2019,1/1/2019,-6144.17
+4. Investasi Lainnya,2020,1/1/2020,-9644.74
+4. Investasi Lainnya,2021,1/1/2021,-10212.38
+4. Investasi Lainnya,2022,1/1/2022,-15641.73
+4. Investasi Lainnya,2023,1/1/2023,-6946
+4. Investasi Lainnya,2024,1/1/2024,-5912.36
+a. Aset,2010,1/1/2010,-1725.26
+a. Aset,2011,1/1/2011,-6754.48
+a. Aset,2012,1/1/2012,-5352.99
+a. Aset,2013,1/1/2013,-3427.38
+a. Aset,2014,1/1/2014,-3426.84
+a. Aset,2015,1/1/2015,-11812.13
+a. Aset,2016,1/1/2016,1499.07
+a. Aset,2017,1/1/2017,-13487.25
+a. Aset,2018,1/1/2018,-8233.41
+a. Aset,2019,1/1/2019,-12202.86
+a. Aset,2020,1/1/2020,-11908.5
+a. Aset,2021,1/1/2021,-9486.4
+a. Aset,2022,1/1/2022,-15884.11
+a. Aset,2023,1/1/2023,-11315.53
+a. Aset,2024,1/1/2024,-16024.11
+b. Kewajiban,2010,1/1/2010,3987.46
+b. Kewajiban,2011,1/1/2011,4953.69
+b. Kewajiban,2012,1/1/2012,7275.42
+b. Kewajiban,2013,1/1/2013,2644.66
+b. Kewajiban,2014,1/1/2014,7698.63
+b. Kewajiban,2015,1/1/2015,1748.12
+b. Kewajiban,2016,1/1/2016,-7315.88
+b. Kewajiban,2017,1/1/2017,2739.81
+b. Kewajiban,2018,1/1/2018,11499.31
+b. Kewajiban,2019,1/1/2019,6058.69
+b. Kewajiban,2020,1/1/2020,2263.76
+b. Kewajiban,2021,1/1/2021,-725.98
+b. Kewajiban,2022,1/1/2022,242.38
+b. Kewajiban,2023,1/1/2023,4369.53
+b. Kewajiban,2024,1/1/2024,10111.75
+b. Investasi Lainnya - Kewajiban - Sektor publik,2010,1/1/2010,1756.04
+b. Investasi Lainnya - Kewajiban - Sektor publik,2011,1/1/2011,-2258.17
+b. Investasi Lainnya - Kewajiban - Sektor publik,2012,1/1/2012,2453.31
+b. Investasi Lainnya - Kewajiban - Sektor publik,2013,1/1/2013,-1375.64
+b. Investasi Lainnya - Kewajiban - Sektor publik,2014,1/1/2014,-4208.6
+b. Investasi Lainnya - Kewajiban - Sektor publik,2015,1/1/2015,-189.86
+b. Investasi Lainnya - Kewajiban - Sektor publik,2016,1/1/2016,-2368.59
+b. Investasi Lainnya - Kewajiban - Sektor publik,2017,1/1/2017,-1352.81
+b. Investasi Lainnya - Kewajiban - Sektor publik,2018,1/1/2018,-983.13
+b. Investasi Lainnya - Kewajiban - Sektor publik,2019,1/1/2019,-2555.28
+b. Investasi Lainnya - Kewajiban - Sektor publik,2020,1/1/2020,1989.29
+b. Investasi Lainnya - Kewajiban - Sektor publik,2021,1/1/2021,4932.92
+b. Investasi Lainnya - Kewajiban - Sektor publik,2022,1/1/2022,2404.66
+b. Investasi Lainnya - Kewajiban - Sektor publik,2023,1/1/2023,5077.69
+b. Investasi Lainnya - Kewajiban - Sektor publik,2024,1/1/2024,9926.79
+b. Investasi Lainnya - Kewajiban - Sektor swasta,2010,1/1/2010,2231.42
+b. Investasi Lainnya - Kewajiban - Sektor swasta,2011,1/1/2011,7211.87
+b. Investasi Lainnya - Kewajiban - Sektor swasta,2012,1/1/2012,4822.11
+b. Investasi Lainnya - Kewajiban - Sektor swasta,2013,1/1/2013,4020.31
+b. Investasi Lainnya - Kewajiban - Sektor swasta,2014,1/1/2014,11907.23
+b. Investasi Lainnya - Kewajiban - Sektor swasta,2015,1/1/2015,1937.98
+b. Investasi Lainnya - Kewajiban - Sektor swasta,2016,1/1/2016,-4947.29
+b. Investasi Lainnya - Kewajiban - Sektor swasta,2017,1/1/2017,4092.62
+b. Investasi Lainnya - Kewajiban - Sektor swasta,2018,1/1/2018,12482.44
+b. Investasi Lainnya - Kewajiban - Sektor swasta,2019,1/1/2019,8613.97
+b. Investasi Lainnya - Kewajiban - Sektor swasta,2020,1/1/2020,274.47
+b. Investasi Lainnya - Kewajiban - Sektor swasta,2021,1/1/2021,-5658.9
+b. Investasi Lainnya - Kewajiban - Sektor swasta,2022,1/1/2022,-2162.28
+b. Investasi Lainnya - Kewajiban - Sektor swasta,2023,1/1/2023,-708.16
+b. Investasi Lainnya - Kewajiban - Sektor swasta,2024,1/1/2024,184.96
+IV. Total (I + II + III),2010,1/1/2010,31670.26
+IV. Total (I + II + III),2011,1/1/2011,15321.3
+IV. Total (I + II + III),2012,1/1/2012,490.5
+IV. Total (I + II + III),2013,1/1/2013,-7138.58
+IV. Total (I + II + III),2014,1/1/2014,17432.79
+IV. Total (I + II + III),2015,1/1/2015,-659.01
+IV. Total (I + II + III),2016,1/1/2016,12394.09
+IV. Total (I + II + III),2017,1/1/2017,12536.41
+IV. Total (I + II + III),2018,1/1/2018,-5413.94
+IV. Total (I + II + III),2019,1/1/2019,6323.85
+IV. Total (I + II + III),2020,1/1/2020,3487.99
+IV. Total (I + II + III),2021,1/1/2021,16083.11
+IV. Total (I + II + III),2022,1/1/2022,4534.59
+IV. Total (I + II + III),2023,1/1/2023,7832.3
+IV. Total (I + II + III),2024,1/1/2024,9045.94
+V. Selisih Perhitungan Bersih,2010,1/1/2010,-1327.16
+V. Selisih Perhitungan Bersih,2011,1/1/2011,-3464.68
+V. Selisih Perhitungan Bersih,2012,1/1/2012,-275.38
+V. Selisih Perhitungan Bersih,2013,1/1/2013,-186.15
+V. Selisih Perhitungan Bersih,2014,1/1/2014,-2184.2
+V. Selisih Perhitungan Bersih,2015,1/1/2015,-439.04
+V. Selisih Perhitungan Bersih,2016,1/1/2016,-305.23
+V. Selisih Perhitungan Bersih,2017,1/1/2017,-950.36
+V. Selisih Perhitungan Bersih,2018,1/1/2018,-1717.35
+V. Selisih Perhitungan Bersih,2019,1/1/2019,-1647.91
+V. Selisih Perhitungan Bersih,2020,1/1/2020,-891.3
+V. Selisih Perhitungan Bersih,2021,1/1/2021,-2622.3
+V. Selisih Perhitungan Bersih,2022,1/1/2022,-535.12
+V. Selisih Perhitungan Bersih,2023,1/1/2023,-1531.48
+V. Selisih Perhitungan Bersih,2024,1/1/2024,-1836.32
+VI. Neraca Keseluruhan (IV + V),2010,1/1/2010,30343.1
+VI. Neraca Keseluruhan (IV + V),2011,1/1/2011,11856.61
+VI. Neraca Keseluruhan (IV + V),2012,1/1/2012,215.12
+VI. Neraca Keseluruhan (IV + V),2013,1/1/2013,-7324.73
+VI. Neraca Keseluruhan (IV + V),2014,1/1/2014,15248.59
+VI. Neraca Keseluruhan (IV + V),2015,1/1/2015,-1098.05
+VI. Neraca Keseluruhan (IV + V),2016,1/1/2016,12088.87
+VI. Neraca Keseluruhan (IV + V),2017,1/1/2017,11586.04
+VI. Neraca Keseluruhan (IV + V),2018,1/1/2018,-7131.28
+VI. Neraca Keseluruhan (IV + V),2019,1/1/2019,4675.93
+VI. Neraca Keseluruhan (IV + V),2020,1/1/2020,2596.7
+VI. Neraca Keseluruhan (IV + V),2021,1/1/2021,13460.81
+VI. Neraca Keseluruhan (IV + V),2022,1/1/2022,3999.46
+VI. Neraca Keseluruhan (IV + V),2023,1/1/2023,6300.82
+VI. Neraca Keseluruhan (IV + V),2024,1/1/2024,7209.63
+VII. Cadangan Devisa dan yang terkait ³,2010,1/1/2010,-30343.1
+VII. Cadangan Devisa dan yang terkait ³,2011,1/1/2011,-11856.61
+VII. Cadangan Devisa dan yang terkait ³,2012,1/1/2012,-215.12
+VII. Cadangan Devisa dan yang terkait ³,2013,1/1/2013,7324.73
+VII. Cadangan Devisa dan yang terkait ³,2014,1/1/2014,-15248.59
+VII. Cadangan Devisa dan yang terkait ³,2015,1/1/2015,1098.05
+VII. Cadangan Devisa dan yang terkait ³,2016,1/1/2016,-12088.87
+VII. Cadangan Devisa dan yang terkait ³,2017,1/1/2017,-11586.04
+VII. Cadangan Devisa dan yang terkait ³,2018,1/1/2018,7131.28
+VII. Cadangan Devisa dan yang terkait ³,2019,1/1/2019,-4675.93
+VII. Cadangan Devisa dan yang terkait ³,2020,1/1/2020,-2596.7
+VII. Cadangan Devisa dan yang terkait ³,2021,1/1/2021,-13460.81
+VII. Cadangan Devisa dan yang terkait ³,2022,1/1/2022,-3999.46
+VII. Cadangan Devisa dan yang terkait ³,2023,1/1/2023,-6300.82
+VII. Cadangan Devisa dan yang terkait ³,2024,1/1/2024,-7209.63
+A. Transaksi Cadangan Devisa,2010,1/1/2010,-30343.1
+A. Transaksi Cadangan Devisa,2011,1/1/2011,-11856.61
+A. Transaksi Cadangan Devisa,2012,1/1/2012,-215.12
+A. Transaksi Cadangan Devisa,2013,1/1/2013,7324.73
+A. Transaksi Cadangan Devisa,2014,1/1/2014,-15248.59
+A. Transaksi Cadangan Devisa,2015,1/1/2015,1098.05
+A. Transaksi Cadangan Devisa,2016,1/1/2016,-12088.87
+A. Transaksi Cadangan Devisa,2017,1/1/2017,-11586.04
+A. Transaksi Cadangan Devisa,2018,1/1/2018,7131.28
+A. Transaksi Cadangan Devisa,2019,1/1/2019,-4675.93
+A. Transaksi Cadangan Devisa,2020,1/1/2020,-2596.7
+A. Transaksi Cadangan Devisa,2021,1/1/2021,-13460.81
+A. Transaksi Cadangan Devisa,2022,1/1/2022,-3999.46
+A. Transaksi Cadangan Devisa,2023,1/1/2023,-6300.82
+A. Transaksi Cadangan Devisa,2024,1/1/2024,-7209.63
+B. Kredit dan Pinjaman IMF,2010,1/1/2010,
+B. Kredit dan Pinjaman IMF,2011,1/1/2011,
+B. Kredit dan Pinjaman IMF,2012,1/1/2012,
+B. Kredit dan Pinjaman IMF,2013,1/1/2013,
+B. Kredit dan Pinjaman IMF,2014,1/1/2014,
+B. Kredit dan Pinjaman IMF,2015,1/1/2015,
+B. Kredit dan Pinjaman IMF,2016,1/1/2016,
+B. Kredit dan Pinjaman IMF,2017,1/1/2017,
+B. Kredit dan Pinjaman IMF,2018,1/1/2018,
+B. Kredit dan Pinjaman IMF,2019,1/1/2019,
+B. Kredit dan Pinjaman IMF,2020,1/1/2020,
+B. Kredit dan Pinjaman IMF,2021,1/1/2021,
+B. Kredit dan Pinjaman IMF,2022,1/1/2022,
+B. Kredit dan Pinjaman IMF,2023,1/1/2023,
+B. Kredit dan Pinjaman IMF,2024,1/1/2024,
+C. Exceptional Financing,2010,1/1/2010,
+C. Exceptional Financing,2011,1/1/2011,
+C. Exceptional Financing,2012,1/1/2012,
+C. Exceptional Financing,2013,1/1/2013,
+C. Exceptional Financing,2014,1/1/2014,
+C. Exceptional Financing,2015,1/1/2015,
+C. Exceptional Financing,2016,1/1/2016,
+C. Exceptional Financing,2017,1/1/2017,
+C. Exceptional Financing,2018,1/1/2018,
+C. Exceptional Financing,2019,1/1/2019,
+C. Exceptional Financing,2020,1/1/2020,
+C. Exceptional Financing,2021,1/1/2021,
+C. Exceptional Financing,2022,1/1/2022,
+C. Exceptional Financing,2023,1/1/2023,
+C. Exceptional Financing,2024,1/1/2024,
